@@ -44,7 +44,22 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Review", "itemReviewed": { "@id": "https://www.luminatours.co.nz/#business" }, "author": { "@type": "Person", "name": "Alba Viviána Santos" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "We had the best experience, it exceeded our expectations! Arafat was extremely knowledgeable and kind. Would 100% do it again. We highly recommend it!" },
+    {
+      "@type": "Review",
+      "itemReviewed": {
+        "@id": "https://www.luminatours.co.nz/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Alba Viviána Santos"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "We had the best experience, it exceeded our expectations! Arafat was extremely knowledgeable and kind. Would 100% do it again. We highly recommend it!"
+    },
     {
       "@type": "TravelAgency",
       "@id": "https://www.luminatours.co.nz/#business",
@@ -56,18 +71,55 @@
       "telephone": "+64211335754",
       "email": "hello@luminatours.co.nz",
       "priceRange": "$$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Queenstown", "addressRegion": "Otago", "addressCountry": "NZ" },
-      "geo": { "@type": "GeoCoordinates", "latitude": -45.0312, "longitude": 168.6626 },
-      "areaServed": ["Queenstown", "Wakatipu", "Otago", "South Island, New Zealand"],
-      "knowsAbout": ["Astrophotography", "Stargazing tours", "Milky Way photography", "Night sky photography"],
-      "sameAs": ["https://www.instagram.com/luminatoursnz/", "https://www.facebook.com/luminatoursqueenstown"]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queenstown",
+        "addressRegion": "Otago",
+        "addressCountry": "NZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -45.0312,
+        "longitude": 168.6626
+      },
+      "areaServed": [
+        "Queenstown",
+        "Wakatipu",
+        "Otago",
+        "South Island, New Zealand"
+      ],
+      "knowsAbout": [
+        "Astrophotography",
+        "Stargazing tours",
+        "Milky Way photography",
+        "Night sky photography"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/luminatoursnz/",
+        "https://www.facebook.com/luminatoursqueenstown"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.luminatours.co.nz/" },
-        { "@type": "ListItem", "position": 2, "name": "Experiences", "item": "https://www.luminatours.co.nz/experiences" },
-        { "@type": "ListItem", "position": 3, "name": "Stargazing & Astrophotography", "item": "https://www.luminatours.co.nz/stargazing-astrophotography" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.luminatours.co.nz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Experiences",
+          "item": "https://www.luminatours.co.nz/experiences"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stargazing & Astrophotography",
+          "item": "https://www.luminatours.co.nz/stargazing-astrophotography"
+        }
       ]
     },
     {
@@ -75,37 +127,113 @@
       "@id": "https://www.luminatours.co.nz/stargazing-astrophotography#tour",
       "name": "Stargazing & Astrophotography Tour, Queenstown",
       "description": "A private two to three hour stargazing and astrophotography experience near Queenstown, led by a local astrophotographer. You are guided to secret dark-sky locations chosen for Milky Way visibility, and photographed beneath the stars, with a set of edited night-sky images delivered afterwards.",
-      "image": ["https://www.luminatours.co.nz/image/home/stargazing-astrophotography.webp"],
-      "touristType": ["Couples", "Photography enthusiasts", "Luxury travellers"],
-      "provider": { "@id": "https://www.luminatours.co.nz/#business" },
+      "image": [
+        "https://www.luminatours.co.nz/image/home/stargazing-astrophotography.webp"
+      ],
+      "touristType": [
+        "Couples",
+        "Photography enthusiasts",
+        "Luxury travellers"
+      ],
+      "provider": {
+        "@id": "https://www.luminatours.co.nz/#business"
+      },
       "offers": {
         "@type": "Offer",
         "url": "https://www.luminatours.co.nz/stargazing-astrophotography#enquire",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "NZD",
-        "category": "Private guided tour"
+        "category": "Private guided tour",
+        "price": "895",
+        "description": "From NZD $895 per private group of up to 4 guests. Evening, 2 to 3 hours."
       },
       "itinerary": {
         "@type": "ItemList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Evening pickup from your Queenstown accommodation" },
-          { "@type": "ListItem", "position": 2, "name": "Scenic drive to a secret dark-sky location" },
-          { "@type": "ListItem", "position": 3, "name": "Arrival and night-sky briefing" },
-          { "@type": "ListItem", "position": 4, "name": "Photography session beneath the stars" },
-          { "@type": "ListItem", "position": 5, "name": "Quiet stargazing with a warm drink" },
-          { "@type": "ListItem", "position": 6, "name": "Return drive to Queenstown" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Evening pickup from your Queenstown accommodation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Scenic drive to a secret dark-sky location"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Arrival and night-sky briefing"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Photography session beneath the stars"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Quiet stargazing with a warm drink"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Return drive to Queenstown"
+          }
         ]
       }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "How long is the stargazing and astrophotography tour?", "acceptedAnswer": { "@type": "Answer", "text": "The experience runs for approximately two to three hours, beginning with a private evening pickup from your Queenstown accommodation, timed to the Milky Way's best visibility." } },
-        { "@type": "Question", "name": "When is the best time of year for stargazing in Queenstown?", "acceptedAnswer": { "@type": "Answer", "text": "The tours run through the winter months, best from June to August, on clear and moonless nights when the Milky Way sits at its most prominent over the southern sky." } },
-        { "@type": "Question", "name": "Do I need my own camera or photography experience?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your guide is a professional astrophotographer who photographs you beneath the stars and delivers a set of edited images. You are welcome to bring your own camera and learn along the way, but nothing is required." } },
-        { "@type": "Question", "name": "Where do the tours take place?", "acceptedAnswer": { "@type": "Answer", "text": "You are driven to secret, handpicked dark-sky locations around the Queenstown and Wakatipu region, chosen each night for moon phase, cloud cover and season to find the darkest, clearest skies." } },
-        { "@type": "Question", "name": "What should I bring and wear?", "acceptedAnswer": { "@type": "Answer", "text": "Dress very warmly in layers, with a hat, gloves and closed shoes, as tours run outdoors at night in alpine conditions. We will advise on anything else once your date is confirmed." } },
-        { "@type": "Question", "name": "What happens if the weather is poor?", "acceptedAnswer": { "@type": "Answer", "text": "Clear skies are essential, so your guide watches the forecast closely and will work with you to choose the best night, rescheduling if conditions do not cooperate." } }
+        {
+          "@type": "Question",
+          "name": "How long is the stargazing and astrophotography tour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The experience runs for approximately two to three hours, beginning with a private evening pickup from your Queenstown accommodation, timed to the Milky Way's best visibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the best time of year for stargazing in Queenstown?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tours run through the winter months, best from June to August, on clear and moonless nights when the Milky Way sits at its most prominent over the southern sky."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need my own camera or photography experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your guide is a professional astrophotographer who photographs you beneath the stars and delivers a set of edited images. You are welcome to bring your own camera and learn along the way, but nothing is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the tours take place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You are driven to secret, handpicked dark-sky locations around the Queenstown and Wakatipu region, chosen each night for moon phase, cloud cover and season to find the darkest, clearest skies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I bring and wear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dress very warmly in layers, with a hat, gloves and closed shoes, as tours run outdoors at night in alpine conditions. We will advise on anything else once your date is confirmed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the weather is poor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clear skies are essential, so your guide watches the forecast closely and will work with you to choose the best night, rescheduling if conditions do not cooperate."
+          }
+        }
       ]
     }
   ]
@@ -825,7 +953,7 @@
     <div class="overview-grid" style="margin-top:1rem">
       <div class="reveal">
         <h2>What's included</h2>
-        <dl class="lead-fact"><dt>Duration</dt><dd>2 to 3 hours</dd></dl>
+        <dl class="lead-fact"><dt>Duration</dt><dd>2 to 3 hours</dd></dl><dl class="lead-fact" style="margin-top:1.2rem"><dt>From</dt><dd>NZD $895</dd></dl><p class="season-note" style="margin-top:.4rem">Evening, 2 to 3 hours, per group of up to 4 guests.</p>
       </div>
       <div class="overview-body reveal" data-d="1">
         <p>Your evening is private and unhurried, with everything taken care of. You're collected from your Queenstown accommodation and driven to a secret dark-sky spot, where your guide points out the constellations and the stories behind them, no experience needed. There's time to simply take it in, often with a warm drink in hand, while you're photographed beneath the stars. A few days later, a curated set of professionally edited night-sky images arrives, yours to keep.</p>
