@@ -44,7 +44,22 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Review", "itemReviewed": { "@id": "https://www.luminatours.co.nz/#business" }, "author": { "@type": "Person", "name": "Alba Viviána Santos" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "We had the best experience, it exceeded our expectations! Arafat was extremely knowledgeable and kind. Would 100% do it again. We highly recommend it!" },
+    {
+      "@type": "Review",
+      "itemReviewed": {
+        "@id": "https://www.luminatours.co.nz/#business"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Alba Viviána Santos"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "reviewBody": "We had the best experience, it exceeded our expectations! Arafat was extremely knowledgeable and kind. Would 100% do it again. We highly recommend it!"
+    },
     {
       "@type": "TravelAgency",
       "@id": "https://www.luminatours.co.nz/#business",
@@ -56,18 +71,57 @@
       "telephone": "+64211335754",
       "email": "hello@luminatours.co.nz",
       "priceRange": "$$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Queenstown", "addressRegion": "Otago", "addressCountry": "NZ" },
-      "geo": { "@type": "GeoCoordinates", "latitude": -45.0312, "longitude": 168.6626 },
-      "areaServed": ["Queenstown", "Glenorchy", "Paradise Valley", "Lake Wakatipu", "South Island, New Zealand"],
-      "knowsAbout": ["Glenorchy tours", "Paradise Valley tours", "Lord of the Rings location tours", "Private day tours", "Landscape photography"],
-      "sameAs": ["https://www.instagram.com/luminatoursnz/", "https://www.facebook.com/luminatoursqueenstown"]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queenstown",
+        "addressRegion": "Otago",
+        "addressCountry": "NZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -45.0312,
+        "longitude": 168.6626
+      },
+      "areaServed": [
+        "Queenstown",
+        "Glenorchy",
+        "Paradise Valley",
+        "Lake Wakatipu",
+        "South Island, New Zealand"
+      ],
+      "knowsAbout": [
+        "Glenorchy tours",
+        "Paradise Valley tours",
+        "Lord of the Rings location tours",
+        "Private day tours",
+        "Landscape photography"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/luminatoursnz/",
+        "https://www.facebook.com/luminatoursqueenstown"
+      ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.luminatours.co.nz/" },
-        { "@type": "ListItem", "position": 2, "name": "Experiences", "item": "https://www.luminatours.co.nz/experiences" },
-        { "@type": "ListItem", "position": 3, "name": "Glenorchy & Paradise", "item": "https://www.luminatours.co.nz/glenorchy-paradise-tour" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.luminatours.co.nz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Experiences",
+          "item": "https://www.luminatours.co.nz/experiences"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Glenorchy & Paradise",
+          "item": "https://www.luminatours.co.nz/glenorchy-paradise-tour"
+        }
       ]
     },
     {
@@ -75,37 +129,114 @@
       "@id": "https://www.luminatours.co.nz/glenorchy-paradise-tour#tour",
       "name": "Glenorchy & Paradise Tour from Queenstown",
       "description": "A private Glenorchy and Paradise Valley tour from Queenstown, led by a photographer-guide. The day follows the Lake Wakatipu road to the village of Glenorchy and on into Paradise, the filming country of The Lord of the Rings, with gentle optional walks and a set of professionally edited images delivered afterwards.",
-      "image": ["https://www.luminatours.co.nz/image/glenorchy/glenorchy-paradise-tour-hero.webp"],
-      "touristType": ["Families", "Couples", "Photography enthusiasts", "Luxury travellers"],
-      "provider": { "@id": "https://www.luminatours.co.nz/#business" },
+      "image": [
+        "https://www.luminatours.co.nz/image/glenorchy/glenorchy-paradise-tour-hero.webp"
+      ],
+      "touristType": [
+        "Families",
+        "Couples",
+        "Photography enthusiasts",
+        "Luxury travellers"
+      ],
+      "provider": {
+        "@id": "https://www.luminatours.co.nz/#business"
+      },
       "offers": {
         "@type": "Offer",
         "url": "https://www.luminatours.co.nz/glenorchy-paradise-tour#enquire",
         "availability": "https://schema.org/InStock",
         "priceCurrency": "NZD",
-        "category": "Private guided tour"
+        "category": "Private guided tour",
+        "price": "1790",
+        "description": "From NZD $1,790 per private group of up to 4 guests. Half day, 5 to 6 hours."
       },
       "itinerary": {
         "@type": "ItemList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Private pickup from Queenstown" },
-          { "@type": "ListItem", "position": 2, "name": "The Lake Wakatipu road and Bennett's Bluff" },
-          { "@type": "ListItem", "position": 3, "name": "Glenorchy village and the red wharf" },
-          { "@type": "ListItem", "position": 4, "name": "Into Paradise Valley" },
-          { "@type": "ListItem", "position": 5, "name": "Lunch and hidden corners (optional)" },
-          { "@type": "ListItem", "position": 6, "name": "Return to Queenstown" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Private pickup from Queenstown"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The Lake Wakatipu road and Bennett's Bluff"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Glenorchy village and the red wharf"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Into Paradise Valley"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Lunch and hidden corners (optional)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Return to Queenstown"
+          }
         ]
       }
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "How long is the Glenorchy and Paradise tour?", "acceptedAnswer": { "@type": "Answer", "text": "It is a 5 to 6 hour private journey, beginning with a morning pickup from your Queenstown accommodation and returning by early evening, unhurried and with plenty of stops." } },
-        { "@type": "Question", "name": "How much walking is involved?", "acceptedAnswer": { "@type": "Answer", "text": "Very little, and all of it optional. Glenorchy and Paradise are about gentle strolls, the wharf, the lagoon boardwalks, and short walks into the forest, all paced to suit you, so the day works for every level." } },
-        { "@type": "Question", "name": "Do I need a camera or any photography experience?", "acceptedAnswer": { "@type": "Answer", "text": "Not at all. Your host is a professional photographer who captures the day for you and delivers a set of edited images afterwards. You are welcome to bring your own camera, but nothing is required." } },
-        { "@type": "Question", "name": "Will we see the Lord of the Rings filming locations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Paradise and the country beyond Glenorchy stood in for Middle-earth and other worlds on screen. Your host knows the locations and the stories behind them, and will guide you to the most striking." } },
-        { "@type": "Question", "name": "What should I bring and wear?", "acceptedAnswer": { "@type": "Answer", "text": "Comfortable layers, a light jacket, and closed shoes for the short optional walks, along with sun protection. We will advise on anything else once your date is set." } },
-        { "@type": "Question", "name": "Is the tour suitable for all ages?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The day is private, relaxed and paced for all ages, with gentle optional walks rather than anything strenuous." } }
+        {
+          "@type": "Question",
+          "name": "How long is the Glenorchy and Paradise tour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a 5 to 6 hour private journey, beginning with a morning pickup from your Queenstown accommodation and returning by early evening, unhurried and with plenty of stops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much walking is involved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Very little, and all of it optional. Glenorchy and Paradise are about gentle strolls, the wharf, the lagoon boardwalks, and short walks into the forest, all paced to suit you, so the day works for every level."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a camera or any photography experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. Your host is a professional photographer who captures the day for you and delivers a set of edited images afterwards. You are welcome to bring your own camera, but nothing is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will we see the Lord of the Rings filming locations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Paradise and the country beyond Glenorchy stood in for Middle-earth and other worlds on screen. Your host knows the locations and the stories behind them, and will guide you to the most striking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I bring and wear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comfortable layers, a light jacket, and closed shoes for the short optional walks, along with sun protection. We will advise on anything else once your date is set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the tour suitable for all ages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The day is private, relaxed and paced for all ages, with gentle optional walks rather than anything strenuous."
+          }
+        }
       ]
     }
   ]
@@ -797,6 +928,18 @@
     </div>
   </section>
 
+  <!-- PERSONAL, NOT COMMERCIAL -->
+  <section class="ex-sec wrap" aria-label="Your host">
+    <span class="eyebrow reveal">Not a tour company</span>
+    <h2 class="reveal" data-d="1" style="margin-top:1rem">A travel companion, <em>not a driver with a script</em></h2>
+    <div class="reveal" data-d="1" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(1.2rem,3vw,2.4rem);margin-top:clamp(1.4rem,3vw,2.2rem)">
+      <div><h3 style="font-size:clamp(1.3rem,2.2vw,1.6rem);margin-bottom:.5rem">Hosted by me, every time</h3><p>Lumina is not a tour company with a roster of drivers. It is just me, Arafat, a local photographer who does this out of love for this place. The person who answers your enquiry is the person who picks you up.</p></div>
+      <div><h3 style="font-size:clamp(1.3rem,2.2vw,1.6rem);margin-bottom:.5rem">Flexible, never rigid</h3><p>Want to start a little earlier, linger at a lookout, or skip a stop? Just say so. Times on this page are a guide, and the day bends around you.</p></div>
+      <div><h3 style="font-size:clamp(1.3rem,2.2vw,1.6rem);margin-bottom:.5rem">Personal, not commercial</h3><p>No script, no crowd, no clock-watching. Just the honest local knowledge of a friend who happens to be a professional photographer.</p></div>
+    </div>
+  </section>
+
+
   <!-- GALLERY -->
   <section class="ex-sec wrap" aria-label="Gallery">
     <span class="eyebrow reveal">A glimpse</span>
@@ -814,7 +957,7 @@
     <div class="overview-grid" style="margin-top:1rem">
       <div class="reveal">
         <h2>What's included</h2>
-        <dl class="lead-fact"><dt>Duration</dt><dd>5 to 6 hours</dd></dl>
+        <dl class="lead-fact"><dt>Duration</dt><dd>5 to 6 hours</dd></dl><dl class="lead-fact" style="margin-top:1.2rem"><dt>From</dt><dd>NZD $1,790</dd></dl><p class="season-note" style="margin-top:.4rem">Half day, per group of up to 4 guests.</p>
       </div>
       <div class="overview-body reveal" data-d="1">
         <p>Your day is private from start to finish. From a morning pickup in Queenstown you travel the shore of Lake Wakatipu to Glenorchy, then on into Paradise, pausing at handpicked viewpoints such as Bennett's Bluff along the way. You explore the red wharf, the lagoon and boardwalks, and the forests and braided rivers beyond the village, paced entirely to you. Throughout the day your photographer-guide captures the landscape and your place within it, and a few days later a collection of professionally edited images arrives, yours to keep.</p>
