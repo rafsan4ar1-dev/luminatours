@@ -42,18 +42,107 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": "https://www.luminatours.co.nz/#org", "name": "Lumina Tours", "url": "https://www.luminatours.co.nz/", "email": "hello@luminatours.co.nz", "telephone": "+64211335754", "logo": "https://www.luminatours.co.nz/image/shared/lumina-tours-logo.png", "sameAs": ["https://www.instagram.com/luminatoursnz/", "https://www.facebook.com/luminatoursqueenstown"] },
-    { "@type": "WebSite", "@id": "https://www.luminatours.co.nz/#website", "url": "https://www.luminatours.co.nz/", "name": "Lumina Tours", "publisher": { "@id": "https://www.luminatours.co.nz/#org" } },
-    { "@type": "Person", "@id": "https://www.luminatours.co.nz/#host", "name": "Arafat", "jobTitle": "Host and Photographer", "worksFor": { "@id": "https://www.luminatours.co.nz/#org" } },
-    { "@type": "Blog", "@id": "https://www.luminatours.co.nz/journal#blog", "url": "https://www.luminatours.co.nz/journal", "name": "The Lumina Tours Journal", "description": "Field notes, photography, and stories from the South Island.", "publisher": { "@id": "https://www.luminatours.co.nz/#org" },
+    {
+      "@type": "Organization",
+      "@id": "https://www.luminatours.co.nz/#org",
+      "name": "Lumina Tours",
+      "url": "https://www.luminatours.co.nz/",
+      "email": "hello@luminatours.co.nz",
+      "telephone": "+64211335754",
+      "logo": "https://www.luminatours.co.nz/image/shared/lumina-tours-logo.png",
+      "sameAs": [
+        "https://www.instagram.com/luminatoursnz/",
+        "https://www.facebook.com/luminatoursqueenstown"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.luminatours.co.nz/#website",
+      "url": "https://www.luminatours.co.nz/",
+      "name": "Lumina Tours",
+      "publisher": {
+        "@id": "https://www.luminatours.co.nz/#org"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.luminatours.co.nz/#host",
+      "name": "Arafat",
+      "jobTitle": "Host and Photographer",
+      "worksFor": {
+        "@id": "https://www.luminatours.co.nz/#org"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://www.luminatours.co.nz/journal#blog",
+      "url": "https://www.luminatours.co.nz/journal",
+      "name": "The Lumina Tours Journal",
+      "description": "Field notes, photography, and stories from the South Island.",
+      "publisher": {
+        "@id": "https://www.luminatours.co.nz/#org"
+      },
       "blogPost": [
-        { "@type": "BlogPosting", "@id": "https://www.luminatours.co.nz/journal/stargazing-aoraki-mount-cook#post", "url": "https://www.luminatours.co.nz/journal/stargazing-aoraki-mount-cook", "headline": "Stargazing at Aoraki / Mount Cook: A Night in New Zealand's Dark Sky Reserve", "image": "https://www.luminatours.co.nz/image/journal/tasman-lake-astrophotography-mount-cook.webp", "datePublished": "2026-06-20", "dateModified": "2026-06-20", "author": { "@id": "https://www.luminatours.co.nz/#host" }, "publisher": { "@id": "https://www.luminatours.co.nz/#org" } }
-      ] },
-    { "@type": "WebPage", "@id": "https://www.luminatours.co.nz/journal#page", "url": "https://www.luminatours.co.nz/journal", "name": "Journal | Lumina Tours", "isPartOf": { "@id": "https://www.luminatours.co.nz/#website" }, "about": { "@id": "https://www.luminatours.co.nz/journal#blog" } },
-    { "@type": "BreadcrumbList", "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.luminatours.co.nz/" },
-      { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://www.luminatours.co.nz/journal" }
-    ] }
+        {
+          "@type": "BlogPosting",
+          "url": "https://www.luminatours.co.nz/southern-lights-queenstown",
+          "headline": "Southern Lights in Queenstown: A One in a Thousand Night Over Lake Wakatipu",
+          "image": "https://www.luminatours.co.nz/image/aurora/aurora-australis-milky-way-lake-wakatipu-queenstown.webp",
+          "datePublished": "2026-12-12",
+          "dateModified": "2026-12-12",
+          "author": {
+            "@id": "https://www.luminatours.co.nz/#host"
+          },
+          "publisher": {
+            "@id": "https://www.luminatours.co.nz/#org"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.luminatours.co.nz/journal/stargazing-aoraki-mount-cook#post",
+          "url": "https://www.luminatours.co.nz/journal/stargazing-aoraki-mount-cook",
+          "headline": "Stargazing at Aoraki / Mount Cook: A Night in New Zealand's Dark Sky Reserve",
+          "image": "https://www.luminatours.co.nz/image/journal/tasman-lake-astrophotography-mount-cook.webp",
+          "datePublished": "2026-06-20",
+          "dateModified": "2026-06-20",
+          "author": {
+            "@id": "https://www.luminatours.co.nz/#host"
+          },
+          "publisher": {
+            "@id": "https://www.luminatours.co.nz/#org"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luminatours.co.nz/journal#page",
+      "url": "https://www.luminatours.co.nz/journal",
+      "name": "Journal | Lumina Tours",
+      "isPartOf": {
+        "@id": "https://www.luminatours.co.nz/#website"
+      },
+      "about": {
+        "@id": "https://www.luminatours.co.nz/journal#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.luminatours.co.nz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Journal",
+          "item": "https://www.luminatours.co.nz/journal"
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -738,19 +827,25 @@
 
   <section class="journal-list wrap" aria-label="Latest stories">
     <article class="jfeature reveal">
-      <a class="jfeature-media" href="/journal/best-views-in-queenstown" aria-label="Read: The Best Views in Queenstown">
-        <img src="/image/queenstown/queenstown-sightseeing-tour-hero.webp" alt="Queenstown and Lake Wakatipu beneath the Remarkables mountain range" loading="eager" decoding="async">
+      <a class="jfeature-media" href="/southern-lights-queenstown" aria-label="Read: Southern Lights in Queenstown">
+        <img src="/image/aurora/aurora-australis-milky-way-lake-wakatipu-queenstown.webp" alt="Red and green Aurora Australis and the Milky Way over Lake Wakatipu, Queenstown" loading="eager" decoding="async">
       </a>
       <div class="jfeature-body">
-        <span class="eyebrow">Queenstown &amp; Lake Wakatipu</span>
-        <h2><a href="/journal/best-views-in-queenstown">The Best Views in Queenstown: Where a Photographer Goes for the Light</a></h2>
-        <p class="jmeta">16 July 2026 &middot; 7 min read</p>
-        <p class="jexcerpt">Queenstown is a town built inside a viewpoint. These are the places I return to, and the hours when each one comes alive.</p>
-        <a class="jread" href="/journal/best-views-in-queenstown">Read the story</a>
+        <span class="eyebrow">Southern Lights &amp; stargazing</span>
+        <h2><a href="/southern-lights-queenstown">Southern Lights in Queenstown: A One in a Thousand Night Over Lake Wakatipu</a></h2>
+        <p class="jmeta">12 December 2026 &middot; 6 min read</p>
+        <p class="jexcerpt">A strong aurora, Saturn at its brightest, 47 Tucanae in the eyepiece and a calm, dark lake. The night of 4 October 2026, and how you can see the Aurora Australis in Queenstown.</p>
+        <a class="jread" href="/southern-lights-queenstown">Read the story</a>
       </div>
     </article>
 
     <div class="journal-grid">
+      <a class="jcard" href="/journal/best-views-in-queenstown">
+        <div class="jcard-media"><img src="/image/queenstown/queenstown-sightseeing-tour-hero.webp" alt="Queenstown and Lake Wakatipu beneath the Remarkables mountain range" loading="lazy" decoding="async"></div>
+        <span class="eyebrow">Queenstown &amp; Lake Wakatipu</span>
+        <h3>The Best Views in Queenstown: Where a Photographer Goes for the Light</h3>
+        <p class="jmeta">16 July 2026 &middot; 7 min read</p>
+      </a>
       <a class="jcard" href="/journal/milford-sound-in-any-weather">
         <div class="jcard-media"><img src="/image/milford/milford-sound-fiordland-itinerary.webp" alt="Milford Sound and Mitre Peak rising from the water in Fiordland, New Zealand" loading="lazy" decoding="async"></div>
         <span class="eyebrow">Milford Sound &amp; Fiordland</span>
